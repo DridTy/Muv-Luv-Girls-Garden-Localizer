@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/download/v1.0.0/MuvLuv-Girls-Garden-Localizer-v1.0-STEAM-X-PTBR-ES.zip"><strong>⬇ BAIXAR v1.0 — ZIP COMPLETO</strong></a>
+  <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/download/v1.0.3/MuvLuv-Girls-Garden-Localizer-v1.0.3-STEAM-X-PTBR-ES.zip"><strong>⬇ BAIXAR v1.0 — ZIP COMPLETO</strong></a>
   &nbsp;•&nbsp;
   <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/tag/v1.0.0">📦 NOTAS DA VERSÃO</a>
   &nbsp;•&nbsp;
