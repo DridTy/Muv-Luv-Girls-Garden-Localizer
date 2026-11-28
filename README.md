@@ -26,3 +26,13 @@ Para desfazer a tradução, feche o jogo e use **Restaurar tudo**. O Patch X ofi
 [Apoie o projeto no Ko-fi](https://ko-fi.com/dridty).
 
 Projeto comunitário independente. Muv-Luv Girls Garden pertence aos respectivos titulares.
+
+## Primeira instalação e primeira abertura
+
+- O instalador requer **Windows de 64 bits e .NET Framework 4.8**. Se o Windows solicitar esse componente, obtenha o **Runtime** na [página oficial da Microsoft](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48). O Developer Pack não é necessário.
+- O carregador e o runtime usados dentro do jogo já acompanham o ZIP. **Python, Visual Studio e SDK do .NET não são necessários** para usar os textos incluídos no pacote.
+- Na primeira abertura, mantenha a internet disponível: o carregador pode baixar automaticamente bibliotecas de apoio do Unity e gerar os arquivos de suporte. Aguarde a preparação. No teste isolado sem arquivos anteriores, essa etapa levou cerca de quatro minutos; o tempo varia conforme a máquina.
+- Extraia o **ZIP inteiro** antes de abrir o instalador. Copiar apenas o executável deixa componentes necessários de fora.
+- Se houver uma instalação incompleta da tradução, feche o jogo e use **Restaurar tudo**, depois aplique novamente a partir de uma extração completa do ZIP.
+
+Os testes incluem cópias isoladas do jogo sem mods e sem ferramentas de desenvolvimento no ambiente de execução. Eles não substituem uma validação em uma máquina virtual com Windows recém-instalado.
