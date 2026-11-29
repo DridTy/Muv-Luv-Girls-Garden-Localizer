@@ -15,9 +15,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/download/v1.0.0/MuvLuv-Girls-Garden-Localizer-v1.0-STEAM-X-PTBR-ES.zip"><strong>⬇ DESCARGAR v1.0 — ZIP COMPLETO</strong></a>
+  <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/download/v1.0.3/MuvLuv-Girls-Garden-Localizer-v1.0.3-STEAM-X-PTBR-ES.zip"><strong>⬇ DESCARGAR v1.0.3 — ZIP COMPLETO</strong></a>
   &nbsp;•&nbsp;
-  <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/tag/v1.0.0">📦 NOTAS DE LA VERSIÓN</a>
+  <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/tag/v1.0.3">📦 NOTAS DE LA VERSIÓN</a>
   &nbsp;•&nbsp;
   <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/issues">💬 INFORMAR DE UN PROBLEMA</a>
 </p>
@@ -92,7 +92,7 @@ Si el juego se actualiza y el instalador indica una incompatibilidad, consulta l
 
 La instalación en español y portugués, el cambio de idioma, la restauración, la actualización desde versiones anteriores y **diez escenarios de fallo** superaron las pruebas en copias aisladas. También se probó la primera generación de archivos de apoyo sin Python ni SDK en el entorno de ejecución. Estas pruebas no sustituyen una validación en un Windows recién instalado ni la revisión completa dentro del juego.
 
-El ZIP incluye `LEIA-ME.md`, `TESTES.json`, `COBERTURA.json`, código fuente y licencias. El [archivo SHA256 de la v1.0](https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/download/v1.0.0/MuvLuv-Girls-Garden-Localizer-v1.0-STEAM-X-PTBR-ES.zip.sha256) permite comprobar la integridad de la descarga.
+El ZIP incluye `LEIA-ME.md`, `TESTES.json`, `COBERTURA.json`, código fuente y licencias. El [archivo SHA256 de la v1.0.3](https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/download/v1.0.3/MuvLuv-Girls-Garden-Localizer-v1.0.3-STEAM-X-PTBR-ES.zip.sha256) permite comprobar la integridad de la descarga.
 
 ## 💬 Ayuda a mejorar
 
