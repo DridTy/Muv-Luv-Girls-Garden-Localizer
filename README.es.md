@@ -11,13 +11,13 @@
 
 <p align="center">
   <strong>TRADUCCIÓN COMUNITARIA Y GRATUITA · PT-BR / ESPAÑOL · WINDOWS X64 · STEAM + PATCH X</strong><br>
-  <code>v1.0 PÚBLICA</code> <code>COBERTURA Y REVISIÓN PARCIALES</code>
+  <code>v1.0.5 PÚBLICA</code> <code>COBERTURA Y REVISIÓN PARCIALES</code>
 </p>
 
 <p align="center">
-  <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/download/v1.0.3/MuvLuv-Girls-Garden-Localizer-v1.0.3-STEAM-X-PTBR-ES.zip"><strong>⬇ DESCARGAR v1.0.3 — ZIP COMPLETO</strong></a>
+  <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/download/v1.0.5/MuvLuv-Girls-Garden-Localizer-v1.0.5-STEAM-X-PTBR-ES.zip"><strong>⬇ DESCARGAR v1.0.5 — ZIP COMPLETO</strong></a>
   &nbsp;•&nbsp;
-  <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/tag/v1.0.3">📦 NOTAS DE LA VERSIÓN</a>
+  <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/tag/v1.0.5">📦 NOTAS DE LA VERSIÓN</a>
   &nbsp;•&nbsp;
   <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/issues">💬 INFORMAR DE UN PROBLEMA</a>
 </p>
@@ -25,6 +25,12 @@
 **Muv-Luv Girls Garden en español o portugués brasileño, directamente dentro del juego.**
 
 **Girls Garden Localizer**, desarrollado por **DridTy**, instala la traducción en el cliente de Steam con el **Patch X oficial**. Eliges el idioma, aplicas el paquete y puedes restaurar los archivos originales desde el mismo instalador. Las voces se conservan en su idioma original.
+
+## ✨ Novedades de la v1.0.5
+
+**¿Usas Cockpit de Renari?** La v1.0.5 detecta ese mod, muestra un aviso en portugués o español e impide aplicar la traducción mientras el mod esté instalado. Para seguir usando Cockpit, descarga la [v1.0.3 compatible](https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/tag/v1.0.3).
+
+La v1.0.5 mantiene la preparación automática durante la instalación, el cambio entre PT-BR y español y la opción de restaurar traducciones anteriores. Los requisitos no cambian: Patch X oficial, **Descargar todo** completado y el juego configurado en **English**. En equipos más modestos, la instalación puede tardar más de tres minutos.
 
 ## 🌸 Estado de la traducción
 
@@ -50,7 +56,7 @@ Se han probado muestras de menús, diálogos, pantalla de inicio y TALK dentro d
   <img src="assets/launcher-es.png" alt="Instalador v1.0 en español, con selección de idioma, aplicación, restauración y actualizaciones" width="1000">
 </p>
 
-*Captura de la v1.0 en el entorno de pruebas. El cockpit y el traductor local que aparecen en el panel son extras opcionales; no son requisitos para usar los textos de este paquete.*
+*Captura de la v1.0 en el entorno de pruebas. Cockpit aparece en esta captura anterior; en la v1.0.5, impide aplicar la traducción. El traductor local no es necesario.*
 
 - **Português (Brasil) / Español:** elige el idioma de la traducción.
 - **Aplicar:** comprueba la compatibilidad, crea la copia de seguridad e instala los archivos.
@@ -64,7 +70,7 @@ Se han probado muestras de menús, diálogos, pantalla de inicio y TALK dentro d
 1. Instala y actualiza el [juego oficial desde Steam](https://store.steampowered.com/app/4789870/). La v1.0 se preparó para la **build de Steam 26759150**.
 2. Instala el **Patch X oficial** siguiendo las instrucciones del [canal #x-patch del Discord oficial](https://discord.com/channels/1392439567293878282/1560208781613342812).
 3. Abre el juego y consulta **Descargar todo / Download All**. Espera el cálculo, pulsa el botón rosa **OK** y deja que termine la descarga. El tamaño varía según la actualización y los archivos que ya tengas.
-4. **Cierra el juego.** Descarga el **ZIP completo de la v1.0** con el botón de arriba y extrae todo en una carpeta nueva, fuera de la carpeta del juego.
+4. **Cierra el juego.** Descarga el **ZIP completo de la v1.0.5** con el botón de arriba y extrae todo en una carpeta nueva, fuera de la carpeta del juego.
 5. Abre `MuvLuvGirlsGardenLocalizer.exe` y selecciona la carpeta que contiene `muv_luv_girlsgarden_cl.exe`.
 6. Elige **Português (Brasil)** o **Español**, pulsa **Aplicar** y espera la confirmación.
 7. Abre el juego desde Steam y mantén **English** como idioma en sus opciones.
@@ -92,7 +98,7 @@ Si el juego se actualiza y el instalador indica una incompatibilidad, consulta l
 
 La instalación en español y portugués, el cambio de idioma, la restauración, la actualización desde versiones anteriores y **diez escenarios de fallo** superaron las pruebas en copias aisladas. También se probó la primera generación de archivos de apoyo sin Python ni SDK en el entorno de ejecución. Estas pruebas no sustituyen una validación en un Windows recién instalado ni la revisión completa dentro del juego.
 
-El ZIP incluye `LEIA-ME.md`, `TESTES.json`, `COBERTURA.json`, código fuente y licencias. El [archivo SHA256 de la v1.0.3](https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/download/v1.0.3/MuvLuv-Girls-Garden-Localizer-v1.0.3-STEAM-X-PTBR-ES.zip.sha256) permite comprobar la integridad de la descarga.
+El ZIP incluye `LEIA-ME.md`, `TESTES.json`, `COBERTURA.json`, código fuente y licencias. El [archivo SHA256 de la v1.0.5](https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/download/v1.0.5/MuvLuv-Girls-Garden-Localizer-v1.0.5-STEAM-X-PTBR-ES.zip.sha256) permite comprobar la integridad de la descarga.
 
 ## 💬 Ayuda a mejorar
 
