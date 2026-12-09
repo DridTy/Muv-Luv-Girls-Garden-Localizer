@@ -11,29 +11,30 @@
 
 <p align="center">
   <strong>TRADUCCIÓN COMUNITARIA Y GRATUITA · PT-BR / ESPAÑOL · WINDOWS X64 · STEAM + PATCH X / EROLABS X</strong><br>
-  <code>v1.0.8</code> <code>COBERTURA Y REVISIÓN PARCIALES</code>
+  <code>v2.0.0</code> <code>COBERTURA Y REVISIÓN PARCIALES</code>
 </p>
 
 <p align="center">
-  <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/download/v1.0.8/MuvLuv-Girls-Garden-Localizer-v1.0.8-STEAM-EROLABS-PTBR-ES.zip"><strong>⬇ DESCARGAR v1.0.8 — ZIP COMPLETO</strong></a>
+  <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/download/v2.0.0/MuvLuv-Girls-Garden-Localizer-v2.0.0-STEAM-EROLABS-PTBR-ES.zip"><strong>⬇ DESCARGAR v2.0.0 — ZIP COMPLETO</strong></a>
   &nbsp;•&nbsp;
-  <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/tag/v1.0.8">📦 NOTAS DE LA VERSIÓN</a>
+  <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/tag/v2.0.0">📦 NOTAS DE LA VERSIÓN</a>
   &nbsp;•&nbsp;
   <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/issues">💬 INFORMAR DE UN PROBLEMA</a>
 </p>
 
 Traducción comunitaria de **Muv-Luv Girls Garden** al **español y portugués brasileño**. El proyecto cubre partes de la interfaz, escenas de la historia, opciones y subtítulos de voz, incluidas las conversaciones de **TALK**. La cobertura y la revisión siguen en curso.
 
-## ✨ Novedades de la v1.0.8
+## ✨ Novedades de la v2.0.0
 
-- **Steam + Patch X:** traducción actualizada para la compilación **27082494** en español y portugués brasileño.
-- **Recuperación de los menús:** si la actualización de Steam deja archivos de una traducción anterior que el juego no puede cargar, el Localizer detecta la instalación y permite recuperar los originales con **Restaurar todo**.
-- **Erolabs X:** se mantiene la compatibilidad con Windows **1.0.76**. Puedes usar un idioma en Steam y otro en Erolabs en el mismo PC.
+- **Erolabs X:** compatibilidad con la versión **1.0.79** para Windows tras la actualización del 8 de diciembre.
+- **Steam + Patch X:** se mantiene la compatibilidad con la compilación **27082494** y el Patch X oficial.
+- **Historia:** **334 nuevas líneas de diálogo y fragmentos narrados en tres guiones**, entre ellos dos escenas de **Rami**. Se revisó la línea reportada; parte de los textos nuevos aún está pendiente de revisión.
+- **Traductor local opcional:** el Localizer conserva el perfil ya configurado al actualizar o cambiar de idioma. Con el motor local configurado puede traducir líneas nuevas; la traducción incluida funciona sin activar esta función.
 
 | Edición | Versión compatible |
 | :--- | :--- |
 | **Steam + Patch X** | Build 27082494 con el [Patch X oficial](https://discord.com/channels/1392439567293878282/1560208781613342812) instalado |
-| **Erolabs X** | Windows 1.0.76 |
+| **Erolabs X** | Windows 1.0.79 |
 
 ## 🌸 Estado de la traducción
 
@@ -78,7 +79,7 @@ Se han probado muestras de menús, diálogos, pantalla de inicio y TALK dentro d
 4. Elige **Português (Brasil)** o **Español**, pulsa **Aplicar** y espera la confirmación de que la traducción está activa.
 5. Abre el juego y mantén el idioma en **English**.
 
-Para volver a los archivos originales, cierra el juego y usa **Restaurar todo** en la misma carpeta. En Steam, si el Localizer detecta **Cockpit de Renari**, retira el mod antes de aplicar la v1.0.8. El [Localizer v1.0.3](https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/tag/v1.0.3) admitía ese mod en la compilación de entonces.
+Para volver a los archivos originales, cierra el juego y usa **Restaurar todo** en la misma carpeta. En Steam, si el Localizer detecta **Cockpit de Renari**, retira el mod antes de aplicar la v2.0.0. El [Localizer v1.0.3](https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/tag/v1.0.3) admitía ese mod en la compilación de entonces.
 
 **Extrae el ZIP completo.** El ejecutable, la configuración, el manifiesto, los archivos de traducción y el runtime deben permanecer juntos. Los archivos **Source code** que GitHub genera automáticamente no son el instalador.
 
@@ -95,7 +96,7 @@ Para volver a los archivos originales, cierra el juego y usa **Restaurar todo** 
 
 **En Steam, si el juego vuelve al inglés o los botones no abren los menús después de actualizar:**
 
-1. Cierra el juego, extrae el ZIP completo de la v1.0.8 y abre el Localizer. Selecciona **Steam + Patch X** y comprueba la carpeta del juego.
+1. Cierra el juego, extrae el ZIP completo de la v2.0.0 y abre el Localizer. Selecciona **Steam + Patch X** y comprueba la carpeta del juego.
 2. Si el Localizer detecta archivos de la traducción anterior, pulsa **Restaurar todo** y espera la confirmación.
 3. Abre el juego, completa **Descargar todo / Download All** y vuelve a cerrarlo.
 4. Aplica **Español** o **Português (Brasil)**, espera la confirmación de que la traducción está activa y mantén **English** en las opciones del juego.
@@ -112,7 +113,9 @@ En las pruebas documentadas de la v1.0, la instalación en español y portugués
 
 Las notas de la v1.0.8 registran pruebas de recuperación de la instalación de Steam, reaplicación en ambos idiomas y restauración de los archivos originales de la compilación **27082494**. La revisión completa dentro del juego sigue en curso.
 
-El [archivo SHA-256 de la v1.0.8](https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/download/v1.0.8/MuvLuv-Girls-Garden-Localizer-v1.0.8-STEAM-EROLABS-PTBR-ES.zip.sha256) permite comprobar la integridad de la descarga.
+El [archivo SHA-256 de la v2.0.0](https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/download/v2.0.0/MuvLuv-Girls-Garden-Localizer-v2.0.0-STEAM-EROLABS-PTBR-ES.zip.sha256) permite comprobar la integridad de la descarga.
+
+SHA-256 (ZIP): `4512c968623ccc134ec6d38a0795e4c24f281ce093e75215ffd09b92c45075e8`
 
 ## 💬 Ayuda a mejorar
 
