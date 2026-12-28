@@ -15,9 +15,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/download/V3.0.0/MuvLuv-Girls-Garden-Localizer-v3.0.0-STEAM-EROLABS-PTBR-ES.zip"><strong>⬇ DESCARGAR v3.0.0 — ZIP COMPLETO (306 MiB)</strong></a>
+  <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/download/v3.0.0/MuvLuv-Girls-Garden-Localizer-v3.0.0-STEAM-EROLABS-PTBR-ES.zip"><strong>⬇ DESCARGAR v3.0.0 — ZIP COMPLETO (306 MiB)</strong></a>
   &nbsp;•&nbsp;
-  <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/tag/V3.0.0">📦 NOTAS DE LA VERSIÓN</a>
+  <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/tag/v3.0.0">📦 NOTAS DE LA VERSIÓN</a>
   &nbsp;•&nbsp;
   <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/issues">💬 INFORMAR DE UN PROBLEMA</a>
 </p>
@@ -198,7 +198,7 @@ Para volver a los archivos originales, cierra el juego y usa **Restaurar todo** 
 3. Abre el juego, completa **Descargar todo / Download All** y vuelve a cerrarlo.
 4. Aplica **Español** o **Português (Brasil)**, espera la confirmación de que la traducción está activa y mantén **English** en las opciones del juego.
 
-**Si vienes de la v2.0.1 o anterior**, descarga el [ZIP completo de la v3.0.0](https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/download/V3.0.0/MuvLuv-Girls-Garden-Localizer-v3.0.0-STEAM-EROLABS-PTBR-ES.zip), extráelo en una carpeta nueva y sigue los pasos de instalación anteriores. No es necesario instalar la v2.0.2 antes.
+**Si vienes de la v2.0.1 o anterior**, descarga el [ZIP completo de la v3.0.0](https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/download/v3.0.0/MuvLuv-Girls-Garden-Localizer-v3.0.0-STEAM-EROLABS-PTBR-ES.zip), extráelo en una carpeta nueva y sigue los pasos de instalación anteriores. No es necesario instalar la v2.0.2 antes.
 
 El launcher consulta automáticamente las versiones estables en GitHub y descarga los paquetes compatibles en segundo plano. Verifica el SHA-256, prepara la nueva versión en una carpeta separada y conserva la anterior si se interrumpe la descarga. Cuando esté lista, pulsa **Abrir versión nueva** o vuelve a abrir el mismo ejecutable o acceso directo. **Actualizar el launcher no actualiza la traducción instalada:** cierra el juego y pulsa **Aplicar**.
 
@@ -249,7 +249,7 @@ En las pruebas documentadas de la v1.0, la instalación en español y portugués
 
 Las notas de la v1.0.8 registran pruebas de recuperación de la instalación de Steam, reaplicación en ambos idiomas y restauración de los archivos originales de la compilación **27082494**. La revisión completa dentro del juego sigue en curso.
 
-El [archivo SHA-256 de la v3.0.0](https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/download/V3.0.0/MuvLuv-Girls-Garden-Localizer-v3.0.0-STEAM-EROLABS-PTBR-ES.zip.sha256) permite comprobar la integridad de la descarga.
+El [archivo SHA-256 de la v3.0.0](https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/download/v3.0.0/MuvLuv-Girls-Garden-Localizer-v3.0.0-STEAM-EROLABS-PTBR-ES.zip.sha256) permite comprobar la integridad de la descarga.
 
 SHA-256 (ZIP): `9f7b41768f950f5426463b8a641fb40904b701997c854e04b86e819274358749`
 
