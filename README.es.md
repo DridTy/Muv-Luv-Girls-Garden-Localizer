@@ -11,25 +11,118 @@
 
 <p align="center">
   <strong>TRADUCCIÓN COMUNITARIA Y GRATUITA · PT-BR / ESPAÑOL · WINDOWS X64 · STEAM + PATCH X / EROLABS X</strong><br>
-  <code>v2.0.1</code> <code>COBERTURA Y REVISIÓN PARCIALES</code>
+  <code>v3.0.0</code> <code>COBERTURA Y REVISIÓN PARCIALES</code>
 </p>
 
 <p align="center">
-  <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/download/v2.0.1/MuvLuv-Girls-Garden-Localizer-v2.0.1-STEAM-EROLABS-PTBR-ES.zip"><strong>⬇ DESCARGAR v2.0.1 — ZIP COMPLETO</strong></a>
+  <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/download/V3.0.0/MuvLuv-Girls-Garden-Localizer-v3.0.0-STEAM-EROLABS-PTBR-ES.zip"><strong>⬇ DESCARGAR v3.0.0 — ZIP COMPLETO (306 MiB)</strong></a>
   &nbsp;•&nbsp;
-  <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/tag/v2.0.1">📦 NOTAS DE LA VERSIÓN</a>
+  <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/tag/V3.0.0">📦 NOTAS DE LA VERSIÓN</a>
   &nbsp;•&nbsp;
   <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/issues">💬 INFORMAR DE UN PROBLEMA</a>
 </p>
 
 Traducción comunitaria de **Muv-Luv Girls Garden** al **español y portugués brasileño**. El proyecto cubre partes de la interfaz, escenas de la historia, opciones y subtítulos de voz, incluidas las conversaciones de **TALK**. La cobertura y la revisión siguen en curso.
 
-## ✨ Novedades de la v2.0.1
+[Compatibilidad](#-versiones-compatibles) · [Instalación](#-cómo-instalar) · [Desactivar traducción automática](#-desactivar-la-traducción-automática)
+
+## ✨ Novedades de la v3.0.0
+
+La versión 3.0.0 representa una de las mayores evoluciones del proyecto hasta la fecha, con cambios importantes en la interfaz, las actualizaciones y, sobre todo, en la forma de traducir los textos del juego.
+
+Esta actualización también reúne las mejoras desarrolladas durante la versión 2.0.2.
+
+### 🎨 Nuevo launcher
+
+El launcher se ha rediseñado por completo.
+
+- Nueva identidad visual con fondo personalizado.
+- Interfaz oscura con detalles en turquesa y lila.
+- Nuevo panel de actualizaciones.
+- Panel dedicado a identificar el juego y los mods.
+- Indicador de traducción activa, idioma instalado y fecha de aplicación.
+- Mejor organización de los controles.
+- Interfaz disponible en portugués y español.
+- Mejor rendimiento al cambiar el tamaño de la ventana.
+- Corrección de superposiciones de botones y elementos gráficos.
+
+### 🧠 Nuevo sistema de traducción automática sin conexión
+
+En versiones anteriores, la traducción automática de textos ausentes dependía de configurar un motor externo y modelos locales.
+
+A partir de la versión 3.0.0, el paquete incluye el motor y los modelos necesarios para traducir textos adicionales directamente en el ordenador.
+
+El sistema procesa internamente los componentes de texto del juego, sin depender de OCR ni de capturas de pantalla.
+
+#### Características principales
+
+- Traducción automática del inglés al portugués de Brasil y al español.
+- Procesamiento local mediante la CPU.
+- Funcionamiento en segundo plano.
+- Caché persistente independiente por idioma.
+- Reutilización de traducciones ya procesadas.
+- Protección de variables, números y formato.
+- Preservación de campos sensibles, como nombres de jugadores y mensajes de chat.
+- Prioridad para las traducciones ya incluidas en el proyecto.
+
+El sistema no requiere claves de API, suscripciones ni instalación manual de Python.
+
+### 📚 Ampliación de las traducciones
+
+Desde la versión 2.0.1, se han añadido nuevas entradas al diccionario de traducción.
+
+| Contenido | Nuevas entradas |
+|---|---:|
+| Diálogos y narraciones | 682 |
+| Subtítulos de voz | 117 |
+| Opciones de diálogo | 70 |
+| Respuestas | 16 |
+| Publicaciones | 365 |
+| Etiquetas de interfaz | 13 |
+| **Total** | **1.263** |
+
+Parte de estas traducciones se preparó automáticamente y sigue en proceso de revisión.
+
+### 🖥️ Ampliación de la cobertura de la interfaz
+
+El nuevo sistema también se diseñó para reconocer textos que antes permanecían en inglés. Entre los componentes contemplados se incluyen:
+
+- Menús y botones.
+- Perfiles de personajes.
+- Descripciones de habilidades.
+- Objetivos de misiones.
+- Condiciones de desbloqueo.
+- Eventos y desafíos.
+- Descripciones de objetos.
+- Diálogos y narraciones adicionales.
+- Textos con valores dinámicos y numeración de fases.
+
+#### 📊 Resultados de las pruebas
+
+Durante el desarrollo se analizaron **27.859 textos únicos en inglés**, considerando el catálogo en inglés, los componentes de interfaz y las escenas disponibles localmente. Las pruebas utilizaron componentes de Unity y escenas reproducidas antes de iniciar sesión, en copias aisladas.
+
+En las pruebas específicas de textos con traducciones pendientes se obtuvieron estos resultados:
+
+| Idioma | Textos analizados | Con sustitución de palabras | Resultado |
+|---|---:|---:|---:|
+| 🇧🇷 Portugués (Brasil) | 1.864 | 1.520 | 81,5% |
+| 🇪🇸 Español | 1.920 | 1.479 | 77,0% |
+
+Estos porcentajes corresponden exclusivamente a la muestra de textos pendientes analizada. La cobertura total del juego sigue siendo desconocida y algunas sustituciones aún necesitan revisión.
+
+El proyecto también recibió mejoras tras estudiar otras iniciativas de traducción de la comunidad, incluida la referencia rusa. La instalación funciona de manera independiente.
+
+<details>
+<summary>Historial: v2.0.1</summary>
 
 - **Steam + Patch X oficial:** compatibilidad con la compilación **27401527**. Corrige los menús que dejaron de abrir tras la actualización del 15 de diciembre. **Aplicar** detecta los archivos de la traducción anterior y recupera la instalación antes de volver a aplicar el idioma.
 - **Erolabs X:** compatibilidad con **Windows 1.0.81**. El Localizer usa el catálogo de su propia instalación, así que ambas ediciones pueden tener idiomas distintos en el mismo PC.
 - **Actualización automática del Localizer:** al abrirse, busca versiones estables en GitHub, descarga la nueva versión en segundo plano y verifica el SHA-256.
 - **Traducción automática de diálogos:** en las pruebas de esta versión, tradujo una línea fuera del paquete al español en Steam y al portugués brasileño en Erolabs. Es opcional y usa el perfil local de cada instalación.
+
+</details>
+
+## 🎮 Versiones compatibles
 
 | Edición | Versión compatible |
 | :--- | :--- |
@@ -59,15 +152,17 @@ Se han probado muestras de menús, diálogos, pantalla de inicio y TALK dentro d
 ## 🖥️ Conoce el instalador
 
 <p align="center">
-  <img src="assets/launcher-es.png" alt="Instalador v1.0 en español, con selección de idioma, aplicación, restauración y actualizaciones" width="1000">
+  <img src="https://github.com/user-attachments/assets/174fe7d3-69a1-42b2-849c-98ca75b4799c" alt="Launcher v3.0.0 en portugués, con selección de edición e idioma y traducción activa" width="1000">
 </p>
 
-*Captura de la v1.0 en el entorno de pruebas. La interfaz actual también permite elegir la edición del juego. El traductor local es opcional.*
+*Captura de la v3.0.0. La interfaz también está disponible en español.*
 
 - **Português (Brasil) / Español:** elige el idioma de la traducción.
 - **Aplicar:** comprueba la compatibilidad, crea la copia de seguridad e instala los archivos.
 - **Restaurar todo:** recupera los originales y desactiva la traducción, conservando el Patch X oficial.
-- **Actualizaciones:** busca versiones estables al abrir el Localizer.
+- **Actualizaciones:** consulta versiones estables y prepara la descarga en segundo plano.
+- **Juego y mods:** muestra los detalles de la instalación y los mods detectados.
+- **Indicador de traducción activa:** muestra el idioma instalado y la fecha de aplicación.
 - **Tutorial del Patch X / Cómo descargar todo:** abre las instrucciones y la guía con capturas.
 - **Abrir juego en Steam / Abrir Erolabs X:** inicia la edición seleccionada.
 
@@ -76,12 +171,12 @@ Se han probado muestras de menús, diálogos, pantalla de inicio y TALK dentro d
 > **¿Los menús dejaron de abrir tras actualizar Steam?** Consulta [cómo recuperar los menús](#-actualizar-o-restaurar) antes de intentar usar **Descargar todo** dentro del juego.
 
 1. En el juego, abre **Descargar todo / Download All**. Si hay contenido pendiente, espera a que termine la descarga. Si no hay datos para descargar, puedes continuar.
-2. Cierra el juego, extrae el ZIP completo del Localizer y abre `MuvLuvGirlsGardenLocalizer.exe`.
+2. Cierra ambas ediciones del juego, extrae el ZIP completo de la v3.0.0 en una carpeta nueva y abre `MuvLuvGirlsGardenLocalizer.exe`.
 3. Elige la edición y selecciona la carpeta que contiene el ejecutable del juego. En **Erolabs X**, es la carpeta donde extrajiste el ZIP oficial.
 4. Elige **Português (Brasil)** o **Español**, pulsa **Aplicar** y espera la confirmación de que la traducción está activa.
 5. Abre el juego y mantén el idioma en **English**.
 
-Para volver a los archivos originales, cierra el juego y usa **Restaurar todo** en la misma carpeta. En Steam, si el Localizer detecta **Cockpit de Renari**, retira el mod antes de aplicar la v2.0.1. El [Localizer v1.0.3](https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/tag/v1.0.3) admitía ese mod en la compilación de entonces.
+Para volver a los archivos originales, cierra el juego y usa **Restaurar todo** en la misma carpeta. En Steam, si el Localizer detecta **Cockpit de Renari**, retira el mod antes de aplicar la traducción. El [Localizer v1.0.3](https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/tag/v1.0.3) admitía ese mod en la compilación de entonces.
 
 **Extrae el ZIP completo.** El ejecutable, la configuración, el manifiesto, los archivos de traducción y el runtime deben permanecer juntos. Los archivos **Source code** que GitHub genera automáticamente no son el instalador.
 
@@ -89,8 +184,8 @@ Para volver a los archivos originales, cierra el juego y usa **Restaurar todo** 
 
 - **Windows de 64 bits y .NET Framework 4.8.** Si Windows solicita este componente, instala el **Runtime** desde la [página oficial de Microsoft](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48).
 - **Edición compatible y recursos internos descargados.** En Steam es obligatorio el Patch X oficial.
-- Espacio libre para el paquete y la copia de seguridad de los archivos originales.
-- Internet en el primer inicio: el cargador puede descargar bibliotecas de apoyo de Unity y generar los archivos necesarios. Espera a que termine; en la prueba aislada sin archivos anteriores, tardó unos **cuatro minutos**, aunque el tiempo varía según el ordenador.
+- Espacio libre para extraer el paquete (~306 MiB de descarga), los modelos locales y la copia de seguridad de los archivos originales.
+- Internet en el primer inicio: el cargador puede descargar bibliotecas de apoyo de Unity y generar los archivos necesarios. Espera a que termine; en equipos menos potentes, la preparación puede tardar **más de tres minutos**.
 
 **No necesitas Python, Visual Studio, el SDK de .NET, cockpit ni mods externos.** El cargador y el runtime utilizados por la traducción vienen incluidos en el ZIP.
 
@@ -98,28 +193,65 @@ Para volver a los archivos originales, cierra el juego y usa **Restaurar todo** 
 
 **En Steam, si el juego vuelve al inglés o los botones no abren los menús después de actualizar:**
 
-1. Cierra el juego, extrae el ZIP completo de la v2.0.1 y abre el Localizer. Selecciona **Steam + Patch X** y comprueba la carpeta del juego.
+1. Cierra el juego, extrae el ZIP completo de la v3.0.0 y abre el Localizer. Selecciona **Steam + Patch X** y comprueba la carpeta del juego.
 2. Si el Localizer detecta archivos de la traducción anterior, pulsa **Restaurar todo** y espera la confirmación.
 3. Abre el juego, completa **Descargar todo / Download All** y vuelve a cerrarlo.
 4. Aplica **Español** o **Português (Brasil)**, espera la confirmación de que la traducción está activa y mantén **English** en las opciones del juego.
 
-**Si vienes de la v2.0.0 o anterior**, descarga y extrae manualmente el ZIP completo de la v2.0.1. Es la primera versión con actualización automática.
+**Si vienes de la v2.0.1 o anterior**, descarga el [ZIP completo de la v3.0.0](https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/download/V3.0.0/MuvLuv-Girls-Garden-Localizer-v3.0.0-STEAM-EROLABS-PTBR-ES.zip), extráelo en una carpeta nueva y sigue los pasos de instalación anteriores. No es necesario instalar la v2.0.2 antes.
 
-**A partir de la v2.0.1**, cuando termine la descarga de una nueva versión del Localizer, pulsa **Abrir nova versão** (Abrir nueva versión) o vuelve a abrirlo desde el mismo acceso directo. Para actualizar la traducción instalada, cierra el juego y pulsa **Aplicar**.
+El launcher consulta automáticamente las versiones estables en GitHub y descarga los paquetes compatibles en segundo plano. Verifica el SHA-256, prepara la nueva versión en una carpeta separada y conserva la anterior si se interrumpe la descarga. Cuando esté lista, pulsa **Abrir versión nueva** o vuelve a abrir el mismo ejecutable o acceso directo. **Actualizar el launcher no actualiza la traducción instalada:** cierra el juego y pulsa **Aplicar**.
 
 Para deshacer los cambios, cierra el juego y pulsa **Restaurar todo**. **Conserva la copia de seguridad creada por el instalador** mientras la traducción esté aplicada. Si una instalación de la traducción está incompleta, restaura y vuelve a aplicar desde una extracción completa.
 
 Si el juego se actualiza y el instalador indica una incompatibilidad, consulta las [versiones del proyecto](https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases). Vuelve a consultar **Download All** después de actualizar el juego.
 
+## 🛡️ Compatibilidad y seguridad de la instalación
+
+Se han conservado los mecanismos de protección desarrollados en las versiones anteriores.
+
+- Comprobación de la versión del juego antes de la instalación.
+- Identificación de archivos incompatibles.
+- Detección de instalaciones anteriores.
+- Recuperación de archivos originales compatibles.
+- Conservación de las copias de seguridad.
+- Identificación de otros mods instalados.
+- Configuraciones separadas para Steam y Erolabs.
+
+Si vas a mover el juego, restaura antes y vuelve a aplicar en la nueva carpeta.
+
+## ⚙️ Desactivar la traducción automática
+
+Si prefieres utilizar únicamente las traducciones incluidas en el diccionario, cierra el juego y crea un archivo vacío llamado `desativar-auto.txt` dentro de esta carpeta del juego:
+
+```text
+.DridTy_GG_Native\BepInEx\plugins\DridTy.GirlsGarden
+```
+
+Para reactivarla, elimina el archivo y reinicia el juego. Las respuestas se guardan por idioma en `.DridTy_GG_Native/Auto300`. Se conserva el perfil antiguo, pero ya no se utiliza.
+
+## ⚠️ Observaciones importantes
+
+- La traducción sigue en desarrollo.
+- Los textos nuevos pueden permanecer en inglés durante unos segundos o hasta la próxima vez que se muestren.
+- Las traducciones automáticas pueden contener errores de contexto, género o terminología. Comprueba los datos de compra en el idioma original.
+- Los textos integrados en imágenes pueden seguir en el idioma original.
+- El procesamiento automático puede aumentar el consumo de CPU y memoria.
+- La preparación inicial puede tardar más de tres minutos en equipos menos potentes.
+- La instalación inicial puede requerir conexión para obtener bibliotecas de Unity.
+- Las futuras actualizaciones del juego pueden requerir nuevas adaptaciones del Localizer.
+
 ## ✅ Pruebas y archivos de la versión
+
+Las pruebas de la v3.0.0 registradas en `TESTES.json` se realizaron antes de iniciar sesión en copias aisladas de Windows, con ambos idiomas y ambas ediciones. Incluyen instalación, comprobación de archivos, reproducción de escenas y restauración. `COBERTURA.json` detalla la muestra de textos y las variantes numéricas. No equivalen a una evaluación visual de todas las pantallas ni a una validación completa dentro del juego.
 
 En las pruebas documentadas de la v1.0, la instalación en español y portugués, el cambio de idioma, la restauración, la actualización desde versiones anteriores y **diez escenarios de fallo** superaron las pruebas en copias aisladas. También se probó la primera generación de archivos de apoyo sin Python ni SDK en el entorno de ejecución. Estas pruebas no sustituyen una validación en un Windows recién instalado ni la revisión completa dentro del juego.
 
 Las notas de la v1.0.8 registran pruebas de recuperación de la instalación de Steam, reaplicación en ambos idiomas y restauración de los archivos originales de la compilación **27082494**. La revisión completa dentro del juego sigue en curso.
 
-El [archivo SHA-256 de la v2.0.1](https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/download/v2.0.1/MuvLuv-Girls-Garden-Localizer-v2.0.1-STEAM-EROLABS-PTBR-ES.zip.sha256) permite comprobar la integridad de la descarga.
+El [archivo SHA-256 de la v3.0.0](https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/download/V3.0.0/MuvLuv-Girls-Garden-Localizer-v3.0.0-STEAM-EROLABS-PTBR-ES.zip.sha256) permite comprobar la integridad de la descarga.
 
-SHA-256 (ZIP): `3a1befe13fd59af74cde9791bfb7f858a1145ee743097fd09c4d3829328becdd`
+SHA-256 (ZIP): `9f7b41768f950f5426463b8a641fb40904b701997c854e04b86e819274358749`
 
 ## 💬 Ayuda a mejorar
 
@@ -135,6 +267,14 @@ El paquete utiliza [BepInEx](https://github.com/BepInEx/BepInEx) y [UnityDoorsto
   <strong>Proyecto comunitario, independiente y no oficial.</strong><br>
   Muv-Luv Girls Garden, sus personajes y sus recursos originales pertenecen a sus respectivos titulares.
 </p>
+
+## ❤️ Apoya el proyecto
+
+El proyecto se desarrolla de forma independiente y se ofrece gratuitamente a la comunidad. Si te gusta el trabajo y deseas apoyar el desarrollo de nuevas traducciones, puedes contribuir en [Ko-fi](https://ko-fi.com/dridty).
+
+¡Gracias a quienes acompañan, prueban, informan de problemas y ayudan a mejorar el proyecto!
+
+**DridTy Traducciones: haciendo los juegos más accesibles a nuestra comunidad.**
 
 <p align="center">
   <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/latest">⬇ Versión más reciente</a>
